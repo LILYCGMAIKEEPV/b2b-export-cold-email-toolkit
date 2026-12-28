@@ -1,0 +1,25 @@
+{
+  "name": "b2b-export-cold-email-toolkit",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI to audit MX, SPF, DKIM & DMARC deliverability + high-reply B2B export cold email templates (EN/DE/ES/ZH).",
+  "type": "module",
+  "bin": {
+    "export-mail-check": "./bin/check-domain.mjs"
+  },
+  "scripts": {
+    "check": "node ./bin/check-domain.mjs"
+  },
+  "keywords": [
+    "b2b-lead-generation",
+    "export-lead-generation",
+    "cold-email",
+    "email-deliverability",
+    "mx-check",
+    "spf",
+    "dkim",
+    "dmarc",
+    "google-maps-email-scraper"
+  ],
+  "homepage": "https://futratrade.com/en",
+  "license": "MIT"
+}
